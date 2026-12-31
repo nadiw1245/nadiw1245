@@ -66,6 +66,14 @@ My current focus is on **autonomous AI research systems, real-time 3D & physics 
 **Google DeepMind's Humanity's First Exam (HFE) — Kaggle**  
 Built the HFE Visual Reliability Suite: deterministic visual and spatial adversarial tasks evaluating the reliability floor of frontier multimodal AI models.
 
+## 📈 GitHub Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=nadiw1245&bg_color=0d1117&color=c9d1d9&line=39d353&point=56d364&area=true&area_color=238636&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=nadiw1245&bg_color=ffffff&color=24292f&line=2da44e&point=1a7f37&area=true&area_color=4ac26b&hide_border=true" />
+  <img alt="Nadiw's GitHub Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=nadiw1245&bg_color=0d1117&color=c9d1d9&line=39d353&point=56d364&area=true&area_color=238636&hide_border=true" />
+</picture>
+
 ## 🌐 Connect
 
 Email: nadiw.20260568@iit.ac.lk  
