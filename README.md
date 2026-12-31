@@ -79,6 +79,7 @@ Built the HFE Visual Reliability Suite: deterministic visual and spatial adversa
 ## 🌐 Connect
 
 Email: nadiw.20260568@iit.ac.lk  
+LinkedIn: [E. M. N. N. B. Ekanayake](https://www.linkedin.com/in/e-m-n-n-b-ekanayake-091890273/)  
 X: [@nethnadck](https://x.com/nethnadck)  
 
 ---
