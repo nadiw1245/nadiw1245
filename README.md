@@ -1,0 +1,76 @@
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=nadiw1245.nadiw1245" />
+
+# Hi there, I'm Nadiw 👋
+
+I work at the intersection of AI systems, scientific simulation, and interactive software engineering.
+
+## 🚀 About Me
+
+I am an undergraduate at the Informatics Institute of Technology (IIT), studying how data becomes intelligence and building across AI agents, computational physics, and full-stack systems.
+
+My current focus is on **autonomous AI research systems, real-time 3D & physics simulation, and developer tooling**, where I design systems that turn raw data, geometry, and scientific models into interactive tools.
+
+## 🔬 Research & Projects
+
+- **[OpenScienceAgentBench](https://github.com/nadiw1245/OpenScienceAgentBench)**  
+  Reproducible benchmark and AI research advisor combining live arXiv discovery, evidence-linked paper tracking, and daily digests.
+
+- **[L1 Space Sunshade Study](https://github.com/nadiw1245/l1-sunshade-study)**  
+  First-principles physics study of a Sun–Earth L1 space sunshade using CR3BP orbital dynamics with SRP, limb-darkened penumbra optics, and climate energy-balance modeling.
+
+- **[Forma Kine](https://github.com/nadiw1245/forma-kine)**  
+  Self-verifying parametric CAD and zero-GPU kinematic clearance engine with Monte Carlo print-tolerance yield analysis, CI spatial gating, and an MCP server powered by `forma.wasm`. ([Live](https://forma-kine.vercel.app))
+
+- **[EKONI SQL Studio](https://github.com/nadiw1245/ekoni-sql-studio)**  
+  Next-generation MySQL 9.7 LTS SQL workbench featuring AI `VECTOR(N)` SQL, visual query builder, draggable ER designer, data profiler, and instant REST APIs.
+
+- **[PyBible](https://github.com/nadiw1245/python-final-bible)**  
+  Interactive Python 3 mastery platform with 15 chapters, 9 visual labs, in-browser Pyodide WebAssembly execution with auto-grading, and gamified exams. ([Live](https://python-final-bible.vercel.app))
+
+- **[Lanka Metro 3D](https://github.com/nadiw1245/lanka-metro-3d)**  
+  Real-time Three.js and GLSL WebGL2 3D transit simulation of Colombo — Makumbura Hub, Lotus Tower, Marine Drive, and live Route 138 driving physics. ([Live](https://lanka-metro-3d.vercel.app))
+
+## 🛠️ Tech Stack
+
+### Core Languages
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### AI, Scientific Computing & Simulation
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/-SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![AI Agents](https://img.shields.io/badge/-AI%20Agents-2E8B57?style=flat-square&logoColor=white)
+![MCP](https://img.shields.io/badge/-MCP-6A5ACD?style=flat-square&logoColor=white)
+![WebGL2 / GLSL](https://img.shields.io/badge/-WebGL2%20%2F%20GLSL-0EA5E9?style=flat-square&logo=webgl&logoColor=white)
+
+### Web, 3D & Systems
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/-WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+### Tools & Infrastructure
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-00758F?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+## 📊 Benchmarks & Competitions
+
+**Google DeepMind's Humanity's First Exam (HFE) — Kaggle**  
+Built the HFE Visual Reliability Suite: deterministic visual and spatial adversarial tasks evaluating the reliability floor of frontier multimodal AI models.
+
+## 🌐 Connect
+
+Email: nadiw.20260568@iit.ac.lk  
+X: [@nethnadck](https://x.com/nethnadck)  
+
+---
+
+Every token carries meaning — building systems where data becomes intelligence.
