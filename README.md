@@ -2,13 +2,13 @@
 
 # Hi there, I'm Nadiw 👋
 
-I work at the intersection of AI systems, scientific simulation, and interactive software engineering.
+I work at the intersection of AI & data engineering, computational mathematics, and scientific simulation.
 
 ## 🚀 About Me
 
-I am an undergraduate at the Informatics Institute of Technology (IIT), studying how data becomes intelligence and building across AI agents, computational physics, and full-stack systems.
+I am a **BEng (Hons) Artificial Intelligence and Data Engineering** undergraduate at the Informatics Institute of Technology (IIT), working across AI systems, data engineering, and computational mathematics.
 
-My current focus is on **autonomous AI research systems, real-time 3D & physics simulation, and developer tooling**, where I design systems that turn raw data, geometry, and scientific models into interactive tools.
+My current focus is on **AI agents, data engineering, and mathematical & physics simulation**, where I design systems that go from raw data and first-principles models all the way to interactive intelligence.
 
 ## 🔬 Research & Projects
 
@@ -38,19 +38,21 @@ My current focus is on **autonomous AI research systems, real-time 3D & physics 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### AI, Scientific Computing & Simulation
+### AI, Data & Computational Math
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/-SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/-AI%20Agents-2E8B57?style=flat-square&logoColor=white)
+![Data Engineering](https://img.shields.io/badge/-Data%20Engineering-4A5568?style=flat-square&logoColor=white)
+![Computational Math](https://img.shields.io/badge/-Computational%20Math-8B008B?style=flat-square&logoColor=white)
 ![MCP](https://img.shields.io/badge/-MCP-6A5ACD?style=flat-square&logoColor=white)
-![WebGL2 / GLSL](https://img.shields.io/badge/-WebGL2%20%2F%20GLSL-0EA5E9?style=flat-square&logo=webgl&logoColor=white)
 
 ### Web, 3D & Systems
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![WebGL2 / GLSL](https://img.shields.io/badge/-WebGL2%20%2F%20GLSL-0EA5E9?style=flat-square&logo=webgl&logoColor=white)
 ![WebAssembly](https://img.shields.io/badge/-WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
